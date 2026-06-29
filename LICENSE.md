@@ -1,4 +1,4 @@
-
+Get the ultimate Betternet addon with rare Betternet Addon | high-speed-servers + split-tunneling. Featuring high-speed-servers and split-tunneling, it's the best choice for
 
 
 
